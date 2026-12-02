@@ -7,7 +7,7 @@
 - Mismo `eventId` en ambos tópicos: auditoría es idempotente.
 
 ## Estado 2026-12-02
-Pasos 1 a 8 hechos, subidos a GitHub y backend desplegado en la EC2 (3 ZooKeeper, 3 brokers, Kafka UI, 8 servicios arriba). Pendiente: ruta `ANY /api/kafka/{proxy+}` + OPTIONS en API Gateway, regla del puerto 8090 en el Security Group, frontend nuevo en S3 y prueba con login real.
+Pasos 1 a 8 hechos, subidos a GitHub y desplegados (EC2 con 3 ZooKeeper, 3 brokers, Kafka UI y 8 servicios; ruta `/api/kafka/{proxy+}` en API Gateway; puerto 8090; frontend nuevo en S3). Pendiente: prueba de punta a punta con login real.
 
 ## Pasos
 1. Contrato `contratos/kafka.md`.
