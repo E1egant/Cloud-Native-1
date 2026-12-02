@@ -13,3 +13,7 @@ Cache de JWKS y logs de rechazo de token; probar con token real.
 
 ## EP4 (2026-10-28)
 Proxy `/api/rabbit/**` hacia `ms-rutaexpress-rabbit-admin` (`RABBIT_ADMIN_URL`, rol `Admin`); 15 pruebas verdes. Desplegado en la EC2 y expuesto por el API Gateway (`ANY /api/rabbit/{proxy+}` con JWT authorizer).
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+Proxy `/api/kafka` (rol `Admin`).

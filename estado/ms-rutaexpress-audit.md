@@ -10,3 +10,7 @@ Kafka del caso (3 brokers) en infra; que shipments publique `actor` y migre a `s
 
 ## Bloqueos / necesita de otros
 Tareas detalladas y criterios de "hecho": `tareas/lucas-alcaino.md`.
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+(cambios de Diego) Consumo de ambos tópicos, idempotencia por `eventId`, reintentos y DLT.

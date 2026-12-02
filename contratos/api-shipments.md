@@ -23,3 +23,8 @@ PackageDto       { weightKg, volumeM3, description }
 Cada cambio publica un `ShipmentEvent` a Kafka y una notificación a RabbitMQ (ver `kafka.md`, `rabbitmq.md`).
 
 Seguridad (perfil `secure`): POST → Operador, Admin; PATCH status → Operador, Bodega, Admin; resto autenticado.
+
+## Rol Cliente y capacidad (2026-12-02)
+
+- `POST` admite también `Cliente`; `GET` devuelve a un `Cliente` solo los envíos que creó (404 para ajenos).
+- Al pasar a `ASSIGNED` reserva capacidad en catalog con el primer vehículo disponible y guarda su id en `courierId`. Sin capacidad: 409. Catalog caído: 502.

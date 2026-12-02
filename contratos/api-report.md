@@ -10,3 +10,7 @@ Contrato **implementado**. Consume Kafka (`shipment-events` y `shipments.events`
 | GET | `/api/reports/top-services?range=&limit=` | `[{ "shipmentId", "eventCount", "firstSeen", "lastStatus", "lastSeen" }]` (envíos con más movimientos) |
 
 `range` = horas hacia atrás (entero positivo; `kpis` sin `range` devuelve el acumulado). Solo Admin (perfil `secure`).
+
+## Cambio 2026-12-02
+
+`KpiReportDto` agrega `activeByStatus`: envíos no terminados según su último estado.

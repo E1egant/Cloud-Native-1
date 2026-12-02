@@ -13,3 +13,7 @@ Valores `VITE_*` (tenant, client ids, scope) de Lucas Alcaino — vienen de Azur
 
 ## 2026-10-28
 Tema visual nuevo (paleta azul/turquesa, barra lateral con marca, login, tablas y botones) solo con CSS y marcado de Login/Layout; 12 pruebas y build verdes. Publicado en S3 (`index.html` + assets con su Content-Type).
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+Reportería con refresco cada 5 s, lead time y envíos por hora; auditoría con usuario y filtros. 14 pruebas.

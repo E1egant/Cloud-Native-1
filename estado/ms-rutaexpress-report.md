@@ -10,3 +10,7 @@ Kafka del caso (3 brokers) en infra; que shipments migre a `shipments.events` (D
 
 ## Bloqueos / necesita de otros
 Tareas detalladas y criterios de "hecho": `tareas/lucas-alcaino.md`.
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+(cambios de Diego) Consumidor tipado, reintentos, DLT, relectura al arrancar y `activeByStatus`.

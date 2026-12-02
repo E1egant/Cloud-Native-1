@@ -13,3 +13,7 @@ Clúster RabbitMQ 2 nodos y Kafka 3 brokers + ZK del caso; App Registration con 
 ## Bloqueos / necesita de otros
 Tareas detalladas y criterios de "hecho": `tareas/lucas-alcaino.md` (T1, T3, T4, T6c, T7, T8).
 Acuerdo de roles con Diego; entregar valores de Azure AD por canal privado.
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+(cambios de Diego) `kafka/compose.yml` (3 ZK, 3 brokers, Kafka UI), `mq/compose.yml`, apps con kafka-admin y rabbit-admin.

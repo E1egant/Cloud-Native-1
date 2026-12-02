@@ -16,3 +16,7 @@ Publica `email.send`, `label.gen` (al crear) y `warehouse.ticket` (al pasar a `P
 
 ## Fix 2026-10-28
 El matcher `PATCH /api/shipments/**/status` era inválido en Spring 6 y respondía 500 con el perfil `secure` (rompía el cambio de estado y el ticket de bodega). Corregido a `/api/shipments/*/status`; 20 pruebas, con regresión. Desplegado.
+
+## 2026-12-02 (EP5, subido a GitHub)
+
+Productores tipados a `shipments.events` y `audit.timeline` con actor; rol `Cliente`; reserva de capacidad al aceptar. 22 pruebas.

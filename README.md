@@ -6,7 +6,7 @@ Este repo **no contiene código de los servicios**: es el punto de coordinación
 
 ## Repos del proyecto
 
-Central: este repo (`Cloud-Native-1`). Componentes (9 repos de código):
+Central: este repo (`Cloud-Native-1`). Componentes (10 repos de código):
 
 | Repo | Contenido | Responsable |
 |---|---|---|
@@ -15,12 +15,13 @@ Central: este repo (`Cloud-Native-1`). Componentes (9 repos de código):
 | [ms-rutaexpress-shipments](https://github.com/E1egant/ms-rutaexpress-shipments) | Envíos y máquina de estados | Diego Miranda |
 | [ms-rutaexpress-notify](https://github.com/E1egant/ms-rutaexpress-notify) | Consumidores RabbitMQ (email, bodega, etiqueta) con ACK y DLQ | Diego Miranda |
 | [ms-rutaexpress-rabbit-admin](https://github.com/E1egant/ms-rutaexpress-rabbit-admin) | Administrador REST de RabbitMQ (colas, exchanges, bindings) | Diego Miranda |
+| ms-rutaexpress-kafka-admin | Administrador REST de Kafka (tópicos, configuraciones, consumer groups) | Diego Miranda |
 | [ms-rutaexpress-catalog](https://github.com/E1egant/ms-rutaexpress-catalog) | Servicios, tarifas y capacidad | Lucas Alcaino |
 | [ms-rutaexpress-audit](https://github.com/E1egant/ms-rutaexpress-audit) | Timeline de auditoría (Kafka) | Lucas Alcaino |
 | [ms-rutaexpress-report](https://github.com/E1egant/ms-rutaexpress-report) | KPIs (Kafka) | Lucas Alcaino |
 | [infra](https://github.com/E1egant/infra) | Docker Compose, RabbitMQ, Kafka, Azure AD, API Gateway, EC2 | Lucas Alcaino |
 
-Índice completo con puertos: `REPOS.md`. Pendiente según la pauta: `ms-rutaexpress-kafka-admin` (Lucas Alcaino).
+Índice completo con puertos: `REPOS.md`. Cómo probar Kafka (EP5/EP6): `PRUEBAS-KAFKA.md`.
 
 Cómo probar la entrega de RabbitMQ (EP3/EP4): `PRUEBAS.md`.
 
