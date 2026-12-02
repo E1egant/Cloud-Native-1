@@ -7,7 +7,7 @@
 - Mismo `eventId` en ambos tópicos: auditoría es idempotente.
 
 ## Estado 2026-12-02
-Pasos 1 a 8 hechos, subidos a GitHub y desplegados (EC2 con 3 ZooKeeper, 3 brokers, Kafka UI y 8 servicios; ruta `/api/kafka/{proxy+}` en API Gateway; puerto 8090; frontend nuevo en S3). Pendiente: prueba de punta a punta con login real.
+Pasos 1 a 8 hechos, subidos a GitHub y desplegados (EC2 con 3 ZooKeeper, 3 brokers, Kafka UI y 8 servicios; ruta `/api/kafka/{proxy+}` en API Gateway; puerto 8090; frontend nuevo en S3). Prueba de punta a punta en la nube con login real: OK (envío hasta DELIVERED, auditoría, reportería, Kafka sin lag y DLT vacías, colas RabbitMQ consumidas). CI en verde en todos los repos.
 
 ## Pasos
 1. Contrato `contratos/kafka.md`.

@@ -60,3 +60,4 @@ Registro de avances del proyecto, por push. Este archivo SÍ se versiona en git:
 - 2026-12-02 | Diego Miranda | EP5 | Kafka completo y probado en local: contrato nuevo, productores y consumidores tipados con DLT, `ms-rutaexpress-kafka-admin`, compose de Kafka (3 ZK, 3 brokers, UI) y de RabbitMQ, rol Cliente, reserva de capacidad, reportería y auditoría en el frontend. Probado de punta a punta en Docker.
 - 2026-12-02 | Diego Miranda | todos | EP5 subido a GitHub; clúster Kafka y servicios nuevos desplegados en la EC2. Falta ruta /api/kafka en API Gateway, puerto 8090 y frontend en S3
 - 2026-12-02 | Diego Miranda | despliegue | Ruta /api/kafka en API Gateway, puerto 8090 para Kafka UI y frontend nuevo en S3. Falta la prueba con login real
+- 2026-12-02 | Diego Miranda | pruebas | Flujo completo verificado en la nube con login real; mvnw ejecutable y CI en verde
