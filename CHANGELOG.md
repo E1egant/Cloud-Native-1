@@ -61,3 +61,4 @@ Registro de avances del proyecto, por push. Este archivo SÍ se versiona en git:
 - 2026-12-02 | Diego Miranda | todos | EP5 subido a GitHub; clúster Kafka y servicios nuevos desplegados en la EC2. Falta ruta /api/kafka en API Gateway, puerto 8090 y frontend en S3
 - 2026-12-02 | Diego Miranda | despliegue | Ruta /api/kafka en API Gateway, puerto 8090 para Kafka UI y frontend nuevo en S3. Falta la prueba con login real
 - 2026-12-02 | Diego Miranda | pruebas | Flujo completo verificado en la nube con login real; mvnw ejecutable y CI en verde
+- 2026-12-16 | Diego Miranda | despliegue | Separado en 3 EC2 (aplicación, RabbitMQ, Kafka) con IP fija y puertos restringidos

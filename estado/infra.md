@@ -17,3 +17,7 @@ Acuerdo de roles con Diego; entregar valores de Azure AD por canal privado.
 ## 2026-12-02 (EP5, subido a GitHub)
 
 (cambios de Diego) `kafka/compose.yml` (3 ZK, 3 brokers, Kafka UI), `mq/compose.yml`, apps con kafka-admin y rabbit-admin.
+
+## 2026-12-16 (despliegue en 3 máquinas)
+
+(cambios de Diego) RabbitMQ y Kafka en EC2 propias usando los compose de `infra` sin cambios. Ver `contratos/despliegue.md`.

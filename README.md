@@ -27,7 +27,7 @@ Cómo probar la entrega de RabbitMQ (EP3/EP4): `PRUEBAS.md`.
 
 ## Arquitectura
 
-`JWT (Azure AD) → AWS API Gateway → ms-rutaexpress-bff → microservicio de dominio`, con RabbitMQ para colas de trabajo (notify) y Kafka para streaming (audit, report). Frontend en React (especificado por el profesor). Despliegue en AWS EC2 con Docker Compose.
+`JWT (Azure AD) → AWS API Gateway → ms-rutaexpress-bff → microservicio de dominio`, con RabbitMQ para colas de trabajo (notify) y Kafka para streaming (audit, report). Frontend en React (especificado por el profesor). Despliegue en AWS en 3 EC2 (aplicación, RabbitMQ y Kafka) con Docker Compose; ver `contratos/despliegue.md`.
 
 ## Qué hay en este repo
 

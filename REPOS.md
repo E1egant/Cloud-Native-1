@@ -13,7 +13,7 @@ Organización: cuenta `E1egant` en GitHub (privados; colaborador: `lalcaino` (Lu
 | `ms-rutaexpress-audit` | Timeline, consumidor Kafka (Oracle) | Lucas Alcaino | 8085 | https://github.com/E1egant/ms-rutaexpress-audit |
 | `ms-rutaexpress-report` | KPIs, consumidor Kafka (Oracle) | Lucas Alcaino | 8084 | https://github.com/E1egant/ms-rutaexpress-report |
 | `ms-rutaexpress-rabbit-admin` | Administrador REST de RabbitMQ (colas, exchanges, bindings) | Diego Miranda | 8087 | https://github.com/E1egant/ms-rutaexpress-rabbit-admin |
-| `ms-rutaexpress-kafka-admin` | Administrador REST de Kafka (tópicos, configs, consumer groups) | Diego Miranda | 8086 | pendiente de crear en GitHub |
+| `ms-rutaexpress-kafka-admin` | Administrador REST de Kafka (tópicos, configs, consumer groups) | Diego Miranda | 8086 | https://github.com/E1egant/ms-rutaexpress-kafka-admin |
 | `infra` | Compose apps/mq/kafka, Azure AD, API Gateway, EC2 | Lucas Alcaino | — | https://github.com/E1egant/infra |
 
 `ms-rutaexpress-kafka-admin` (puerto 8086) creado el 2026-12-02. `ms-rutaexpress-rabbit-admin` (Diego, puerto 8087) creado y subido el 2026-10-28.
