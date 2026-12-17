@@ -10,11 +10,15 @@ Contrato **implementado** (fuente: `ms-rutaexpress-shipments`). Diferencias con 
 | PATCH | `/api/shipments/{id}/status` | `{ "status": "ASSIGNED" }` | `ShipmentResponse` |
 
 ```
-ShipmentRequest  { origin, destination, courierId, recipient: RecipientDto, packageInfo: PackageDto }
-ShipmentResponse { id, trackingNumber, origin, destination, courierId, status, recipient, packageInfo, createdAt, updatedAt }
+ShipmentRequest  { origin, destination, courierId, serviceType, recipient: RecipientDto, packageInfo: PackageDto }
+ShipmentResponse { id, trackingNumber, origin, destination, courierId, serviceType, status, recipient, packageInfo, createdAt, updatedAt }
 RecipientDto     { name, phone, email, address }
 PackageDto       { weightKg, volumeM3, description }
 ```
+
+`serviceType` es el nombre del servicio del catálogo solicitado (por ejemplo `Express`, `Estándar`, `Económico`).
+Es opcional en `POST` por compatibilidad: si falta o viene vacío se guarda `Estándar`. Se propaga en el
+`ShipmentEvent` para que reportería pueda rankear los servicios más solicitados.
 
 ## Estados (`ShipmentStatus`)
 

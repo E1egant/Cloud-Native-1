@@ -23,8 +23,11 @@
 
 ```
 { eventId, eventType, schemaVersion, shipmentId, trackingNumber, status, previousStatus,
-  actor, origin, destination, occurredAt }
+  actor, origin, destination, serviceType, occurredAt }
 ```
+
+`serviceType` es el servicio solicitado del catálogo (`Express`, `Estándar`, `Económico`, ...).
+Los eventos antiguos sin este campo se siguen aceptando (`null`).
 
 `AuditEvent` (`audit.timeline`):
 
