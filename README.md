@@ -15,7 +15,7 @@ Central: este repo (`Cloud-Native-1`). Componentes (10 repos de código):
 | [ms-rutaexpress-shipments](https://github.com/E1egant/ms-rutaexpress-shipments) | Envíos y máquina de estados | Diego Miranda |
 | [ms-rutaexpress-notify](https://github.com/E1egant/ms-rutaexpress-notify) | Consumidores RabbitMQ (email, bodega, etiqueta) con ACK y DLQ | Diego Miranda |
 | [ms-rutaexpress-rabbit-admin](https://github.com/E1egant/ms-rutaexpress-rabbit-admin) | Administrador REST de RabbitMQ (colas, exchanges, bindings) | Diego Miranda |
-| ms-rutaexpress-kafka-admin | Administrador REST de Kafka (tópicos, configuraciones, consumer groups) | Diego Miranda |
+| [ms-rutaexpress-kafka-admin](https://github.com/E1egant/ms-rutaexpress-kafka-admin) | Administrador REST de Kafka (tópicos, configuraciones, consumer groups) | Diego Miranda |
 | [ms-rutaexpress-catalog](https://github.com/E1egant/ms-rutaexpress-catalog) | Servicios, tarifas y capacidad | Lucas Alcaino |
 | [ms-rutaexpress-audit](https://github.com/E1egant/ms-rutaexpress-audit) | Timeline de auditoría (Kafka) | Lucas Alcaino |
 | [ms-rutaexpress-report](https://github.com/E1egant/ms-rutaexpress-report) | KPIs (Kafka) | Lucas Alcaino |
@@ -44,13 +44,13 @@ Cómo probar la entrega de RabbitMQ (EP3/EP4): `PRUEBAS.md`.
 
 ## Estado
 
-Los servicios se separaron del monorepo original a un repo por componente (historial conservado). BFF y frontend cumplen la base de la EP1 (JWT con audience y roles, login MSAL). Falta alinear los servicios de dominio con el enunciado: ver `contratos/diferencias-con-el-caso.md` y `estado/`.
+Los servicios se separaron del monorepo original a un repo por componente (historial conservado). EP1 a EP6 implementadas y desplegadas en AWS. Diferencias con el enunciado: `contratos/diferencias-con-el-caso.md`.
 
 ## Decisiones del proyecto
 
 - **Frontend en React** (`@azure/msal-react`), no Angular: lo especificó el profesor. Donde la rúbrica diga Angular, `MsalInterceptor` o guards, se usa el equivalente en React. No cuestionar ni reconfirmar.
-- Backend: Maven con `mvnw` en cada repo. `ms-rutaexpress-bff`: Spring Boot 4.1.1 / Java 21. Servicios de dominio: Spring Boot 3.3.5 / Java 17. BD: H2 en dev y PostgreSQL en `prod` (el caso pide Oracle: decisión pendiente, ver `contratos/diferencias-con-el-caso.md`).
-- Seguridad: JWT de Azure AD validado en API Gateway, BFF y en cada microservicio (firma, vigencia, `issuer`, `audience`, rol). Plantilla con audience, roles y 401/403 en JSON: `ms-rutaexpress-bff/.../security/`. Los servicios de dominio hoy validan solo `issuer` y tienen un perfil dev sin seguridad: hay que alinearlos.
+- Backend: Maven con `mvnw` en cada repo. `ms-rutaexpress-bff`: Spring Boot 4.1.1 / Java 21. Servicios de dominio: Spring Boot 3.3.5 / Java 17. BD: H2 en memoria, también en el despliegue (PostgreSQL disponible en el perfil `prod`; el caso pide Oracle).
+- Seguridad: JWT de Azure AD validado en API Gateway, BFF y en cada microservicio (firma, vigencia, `issuer`, `audience`, rol). Los servicios tienen además un perfil sin seguridad para desarrollo local.
 - Los contratos vigentes describen lo **implementado**; lo que falta para cumplir el enunciado está en `contratos/diferencias-con-el-caso.md`.
 - Flujo: `JWT → API Gateway → ms-rutaexpress-bff → microservicio de dominio`.
 
@@ -71,3 +71,5 @@ Los servicios se separaron del monorepo original a un repo por componente (histo
 
 - **EP1 (16%)**: entrega de enlaces GitHub. Backend compila, con pruebas básicas, BD cloud, filtros JWT; frontend con login IDaaS y JWT en cada llamada. Rúbrica: MSAL/frontend 60%, BFF valida token 40%.
 - **EP2 (24%)**: presentación 5–10 min. API Gateway en la nube con rutas y CORS, JWT válido/ inválido (200/401/403), tenant y usuarios en Azure AD, login con Authorization Code + PKCE, todo desplegado.
+- **EP3 / EP4**: RabbitMQ (colas de trabajo, DLQ, clúster de 2 nodos). Ver `PRUEBAS.md`.
+- **EP5 / EP6**: Kafka (3 brokers, 3 ZooKeeper, auditoría y reportería). Ver `PRUEBAS-KAFKA.md`.
